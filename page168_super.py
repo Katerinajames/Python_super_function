@@ -1,33 +1,30 @@
 
 class Bird:
- def __init__(self):
-	 self.hungry=True
- def eat(self):
-    if self.hungry:
-       print('Aaaah ...')
-       self.hungry = False
-    else:
-       print('No, thanks!')
+    def __init__(self):
+        self.hungry = True
 
-print("-------------------------------")
+    def eat(self):
+        if self.hungry:
+            print("Aaaah ...")
+            self.hungry = False
+        else:
+            print("No, thanks!")
 
 class SongBird(Bird):
-	def __init__(self):
-		super().__init__()
-		self.sound="hiiiiii"
-        
-print("-----------------")
+    def __init__(self):
+        super().__init__()
+        self.sound = "hiiiiii"
 
-b=Bird()
+    def sing(self):
+        print(self.sound)
+
+print("-----------------")
+b = Bird()
 b.eat()
 b.eat()
 
 print("-----------------")
 sb = SongBird()
-print(sb.sound)
+sb.sing()
 sb.eat()
 sb.eat()
-
-
-
-
